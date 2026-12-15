@@ -1,0 +1,5 @@
+Variable,Label,Never_%,Yearly_%,Monthly_%,Weekly_%,Daily_%,Mean,SD
+ai_summarize,Summarizing (X1),44.62,16.35,18.07,14.98,5.98,2.213,1.311
+ai_research,Researching (X2),41.73,16.51,19.76,15.54,6.47,2.285,1.318
+ai_drafting,Drafting (X3),52.95,14.88,15.49,11.38,5.31,2.012,1.272
+ai_learning,Help Me Learn (X4),29.34,14.59,20.22,22.71,13.14,2.757,1.419
